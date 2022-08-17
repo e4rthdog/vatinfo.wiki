@@ -40,6 +40,21 @@ To manage which ones press the `MANAGE` button on the top right:
 * **LOAD:** Loads your saved list from the database. Replaces your current list.
 * **SAVE:** Save the current list to the database.
 
+### GENERAL INFO
+![image](https://user-images.githubusercontent.com/1651764/185206625-370bd97d-566d-4b44-938e-19314dd21654.png)
+The panel shows general connection statistics for the network as well as detailed lists for CTR and APP connections.
+
+### METAR Info
+![image](https://user-images.githubusercontent.com/1651764/185206777-2a5f7c3b-4748-4611-89e8-ee2e820d37d5.png)
+
+The panel shows METAR information.
+
+Buttons:
+* **GET IT:** Fetch the METAR entered in the input box. You can also press ENTER in the input field.
+* **REFRESH:** Manually Refreshes the list.
+* **CLEAR:* Clear the list. **NOT PERSISTED**, it will be lost if you leave/refresh the page unless you `SAVE`.
+* **LOAD:** Loads your saved list from the database. Replaces your current list.
+* **SAVE:** Save the current list to the database.
 
 
 
