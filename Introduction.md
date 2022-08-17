@@ -1,10 +1,19 @@
 # INTRODUCTION TO VATINFO
 > **Disclaimer:** VATINFO uses official VATSIM data for all its datafeeds. _NO PERSONAL_ data whatsoever are stored in the backend.
 
+> LIVE APPLICATION URL: https://apps.estassinos.com/vatinfo 
+
+
 ## VATINFO has 4 panels currently. 
 All panels can be collapsed by the toggle button on their right side: 
 
+**Page refreshes every 15 minutes.**
+
 ![image](https://user-images.githubusercontent.com/1651764/185203609-3fa8b3e9-9af3-4c1a-bad1-e57ac45fd465.png)
+
+The first time that the page loads get you in the "login" screen. This is not a user/password list, it is rather a `UNIQUE ID` that will hold favorite lists (e.g METARS and MEMBERS). If you give someone the id it means that he can view the same page as you. In fact it is useful when a group of people need to see the same information.
+![image](https://user-images.githubusercontent.com/1651764/185207787-cc6e53f1-ff98-4194-a181-3ab491553e73.png)
+
 
 
 ### EVENTS
@@ -52,7 +61,7 @@ The panel shows METAR information.
 Buttons:
 * **GET IT:** Fetch the METAR entered in the input box. You can also press ENTER in the input field.
 * **REFRESH:** Manually Refreshes the list.
-* **CLEAR:* Clear the list. **NOT PERSISTED**, it will be lost if you leave/refresh the page unless you `SAVE`.
+* **CLEAR:** Clear the list. **NOT PERSISTED**, it will be lost if you leave/refresh the page unless you `SAVE`. You can also remove one item if you click the red x button next to the metar.
 * **LOAD:** Loads your saved list from the database. Replaces your current list.
 * **SAVE:** Save the current list to the database.
 
