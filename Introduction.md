@@ -1,13 +1,15 @@
 # INTRODUCTION TO VATINFO
 > **Disclaimer:** VATINFO uses official VATSIM data for all its datafeeds. _NO PERSONAL_ data whatsoever are stored in the backend.
 
-> LIVE APPLICATION URL: https://apps.estassinos.com/vatinfo 
+> **LIVE APPLICATION URL:** https://apps.estassinos.com/vatinfo 
+
+> **Page refreshes every 15 minutes.**
 
 
 ## VATINFO has 4 panels currently. 
 All panels can be collapsed by the toggle button on their right side: 
 
-**Page refreshes every 15 minutes.**
+
 
 ![image](https://user-images.githubusercontent.com/1651764/185203609-3fa8b3e9-9af3-4c1a-bad1-e57ac45fd465.png)
 
