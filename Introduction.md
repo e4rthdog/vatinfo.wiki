@@ -20,7 +20,8 @@ The first time that the page loads get you in the "login" screen. This is not a 
 
 ### EVENTS
 ---
-![image](https://user-images.githubusercontent.com/1651764/185203834-c39a7642-ba71-4a8e-89b6-ee3ae3a1df18.png)
+![image](https://user-images.githubusercontent.com/1651764/185759038-b600e436-59de-4bbe-b566-db3aa8a23745.png)
+
 
 This panel shows today's events (default option), but it can also show wither today's and tomorrow's events, or the events up to 7 days ahead:
 
@@ -31,9 +32,10 @@ Clicking the title, opens the event page on a new tab.
 ### TRACKED MEMBERS
 ---
 
-![image](https://user-images.githubusercontent.com/1651764/185205511-2cf15ba9-27bd-46f0-bec6-b6f77dc2cc5f.png)
+![image](https://user-images.githubusercontent.com/1651764/185759066-b28f3b5f-0e3c-4b37-bd82-f13ce804e827.png)
 
-The user can select the `Callsigns` or `CIDs` that the panel will show when onlinee
+
+The user can select the `Callsigns` or `CIDs` that the panel will show when online
 
 To manage which ones press the `MANAGE` button on the top right:
 
@@ -52,11 +54,12 @@ To manage which ones press the `MANAGE` button on the top right:
 * **SAVE:** Save the current list to the database.
 
 ### GENERAL INFO
-![image](https://user-images.githubusercontent.com/1651764/185206625-370bd97d-566d-4b44-938e-19314dd21654.png)
+![image](https://user-images.githubusercontent.com/1651764/185759083-5ea006b7-ff82-4744-a7df-6abea906fcc2.png)
+
 The panel shows general connection statistics for the network as well as detailed lists for CTR and APP connections.
 
 ### METAR Info
-![image](https://user-images.githubusercontent.com/1651764/185206777-2a5f7c3b-4748-4611-89e8-ee2e820d37d5.png)
+![image](https://user-images.githubusercontent.com/1651764/185759093-24f23088-5338-4041-9e46-9c70b607dc06.png)
 
 The panel shows METAR information.
 
