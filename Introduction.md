@@ -62,9 +62,9 @@ To manage which ones press the `MANAGE` button on the top right:
 The panel shows general connection statistics for the network as well as detailed lists for CTR and APP connections.
 
 ### METAR Info
-![image](https://user-images.githubusercontent.com/1651764/185759093-24f23088-5338-4041-9e46-9c70b607dc06.png)
+![image](https://user-images.githubusercontent.com/1651764/187764219-b8c52096-814e-4f68-b7dc-15c12c1a8862.png)
 
-The panel shows METAR information.
+The panel shows METAR information along with the metar category (VFR,IFR,MVFR ...)
 
 Buttons:
 * **GET IT:** Fetch the METAR entered in the input box. You can also press ENTER in the input field.
