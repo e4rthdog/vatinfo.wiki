@@ -64,7 +64,7 @@ The panel shows general connection statistics for the network as well as detaile
 ### METAR Info
 ![image](https://user-images.githubusercontent.com/1651764/187764219-b8c52096-814e-4f68-b7dc-15c12c1a8862.png)
 
-The panel shows METAR information along with the metar category (VFR,IFR,MVFR ...)
+The panel shows METAR information along with the metar category (VFR,IFR,MVFR,LIFR)
 
 Buttons:
 * **GET IT:** Fetch the METAR entered in the input box. You can also press ENTER in the input field.
