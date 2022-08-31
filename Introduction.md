@@ -20,7 +20,7 @@ The first time that the page loads get you in the "login" screen. This is not a 
 
 ### EVENTS
 ---
-![image](https://user-images.githubusercontent.com/1651764/185759038-b600e436-59de-4bbe-b566-db3aa8a23745.png)
+![image](https://user-images.githubusercontent.com/1651764/187763732-dbcaf0ba-a2bd-4a6d-9652-d99f6d6b0728.png)
 
 
 This panel shows today's events (default option), but it can also show wither today's and tomorrow's events, or the events up to 7 days ahead:
@@ -28,6 +28,9 @@ This panel shows today's events (default option), but it can also show wither to
 ![image](https://user-images.githubusercontent.com/1651764/185203761-d6d45f13-2927-4ec3-8eda-5d8324da5bf9.png)
 
 Clicking the title, opens the event page on a new tab.
+
+There is also the possibility to filter the displayed events, based on your favorite VATSIM Divisions. You can save your preferences by pressing the save button.
+![image](https://user-images.githubusercontent.com/1651764/187763982-39b0878c-7bec-4017-aa1b-f0a068ae9cac.png)
 
 ### TRACKED MEMBERS
 ---
